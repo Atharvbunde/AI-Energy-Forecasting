@@ -217,7 +217,7 @@ After running, you will get:
 
 Save screenshots in `images/` folder.
 
-```markdown
+markdown
 ## 📸 Project Screenshots
 
 ### Dataset Preview
