@@ -225,7 +225,7 @@ markdown
 
 
 ### Prediction Graph
-![Prediction](images/prediction.png)
+![Prediction](images/actual_vs_predicted.png)
 
 ### Results
 ![Results](images/results.png)
